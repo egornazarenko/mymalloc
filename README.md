@@ -4,6 +4,8 @@
 модуль на ассемблере x86-64 (NASM), сравнение с glibc malloc. Подключается к любой программе
 без перекомпиляции через `LD_PRELOAD`.
 
+**Видеодемонстрация:** [смотреть на Google Drive](https://drive.google.com/file/d/1cbeC388E7luAulSEqqrtJOZYLDVXnYO5/view?usp=drive_link)
+
 ## Возможности
 
 - `malloc`, `free`, `calloc`, `realloc`, `memalign`, `aligned_alloc`, `posix_memalign`,
